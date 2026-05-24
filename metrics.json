@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.9666666666666667,
+  "precision_macro": 0.9696969696969697,
+  "recall_macro": 0.9666666666666667,
+  "f1_macro": 0.9665831244778612,
+  "train_size": 120,
+  "test_size": 30,
+  "features": [
+    "SepalLengthCm",
+    "SepalWidthCm",
+    "PetalLengthCm",
+    "PetalWidthCm"
+  ],
+  "classes": [
+    "Iris-setosa",
+    "Iris-versicolor",
+    "Iris-virginica"
+  ]
+}
