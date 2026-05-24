@@ -41,5 +41,8 @@ streamlit run Proyect.py
 ## Team Member
 Ayala Cassiani Orlando José
 
+## StreanLit App
+https://47xury4w2ccuxcjbzwqvzm.streamlit.app
+
 ## Video
 
