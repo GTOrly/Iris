@@ -109,7 +109,21 @@ def main():
         st.write(
             "El dataset contiene 150 registros, 4 variables numéricas y 3 clases balanceadas."
         )
-        st.dataframe(df.head(10), use_container_width=True)
+        
+        # Mostrar muestra balanceada de cada especie
+        balanced_sample = df.groupby("Species").head(5)
+        st.dataframe(balanced_sample, use_container_width=True)
+        
+        # Botón para descargar el dataset completo
+        col1, col2 = st.columns([3, 1])
+        with col2:
+            csv = df.to_csv(index=False)
+            st.download_button(
+                label="📥 Descargar Dataset",
+                data=csv,
+                file_name="Iris_complete.csv",
+                mime="text/csv"
+            )
 
         st.subheader("Distribución de clases")
         class_counts = df["Species"].value_counts().reset_index()
